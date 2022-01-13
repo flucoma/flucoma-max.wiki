@@ -1,3 +1,5 @@
+These are instructions for compiling the FluCoMa package on your own machines. This may be useful if you are compiling for an unusual setup or want to compile for optimal performance. 
+
 ## Pre-requisites
 
 * [CMake](http://cmake.org) >= 3.11
