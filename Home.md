@@ -1,6 +1,6 @@
 Welcome to the wiki of the Fluid Corpus Manipulation Toolbox for Max.
 
-<img src='https://learn.flucoma.org/img/onlylogo.svg' style='max-width: 30%' />
+<img src='https://learn.flucoma.org/img/onlylogo.svg' style='width:100px' />
 
 This wiki contains documentation for the code, rather than for the tools themselves.
 
