@@ -1,6 +1,7 @@
-Welcome to the wiki of the Fluid Corpus Manipulation Toolbox for Max.
+
 
 <p align="center">
+Welcome to the wiki of the Fluid Corpus Manipulation Toolbox for Max.
 <img src='https://learn.flucoma.org/img/onlylogo.svg' width='10%'/>
 </p>
 
